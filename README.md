@@ -2,11 +2,15 @@
 
 **Étudiante & développeuse full-stack** — Cameroun
 
-Je conçois des applications qui doivent fonctionner là où l'infrastructure ne
-suit pas toujours : réseau intermittent, téléphones d'entrée de gamme,
-utilisateurs pressés. Cette contrainte oriente la plupart de mes choix
-techniques — architectures hors ligne d'abord, synchronisation différée,
-interfaces qui vont à l'essentiel.
+Je développe des applications métier — web, mobile et **modules Odoo** — pour
+des contextes où l'infrastructure ne suit pas toujours : réseau intermittent,
+téléphones d'entrée de gamme, utilisateurs pressés. Cette contrainte oriente la
+plupart de mes choix techniques — architectures hors ligne d'abord,
+synchronisation différée, interfaces qui vont à l'essentiel.
+
+**Socle solide en développement Odoo** (versions 15 et 17) : modèles et
+héritage, champs calculés, contraintes, vues et assistants, rapports QWeb,
+tâches planifiées, sécurité par groupes.
 
 ---
 
@@ -32,7 +36,7 @@ Un passager scanne le code QR collé dans un taxi et sait, **avant de monter**,
 qui conduit et si ses papiers ont été contrôlés. Une fois à bord, il partage
 son trajet avec un proche et peut déclencher une alerte d'un seul appui.
 
-[→ Voir le projet](https://github.com/Fanoelle/Securite-taxi)
+*Dépôt privé — démonstration sur demande*
 
 ### 🤝 Mutuelle — module Odoo 17
 *Gestion d'une mutuelle d'entreprise*
@@ -67,10 +71,10 @@ pédagogique, délivrance d'attestation.
 
 ## Ce que j'utilise
 
+**Odoo** — versions 15 et 17, modules métier, rapports QWeb, tâches planifiées
 **Back-end** — NestJS, Django, Node.js, PostgreSQL
 **Mobile** — Flutter, Dart, SQLite
 **Front-end** — React, Next.js, TypeScript
-**ERP** — Odoo 15 & 17, modules métier, rapports QWeb
 **Outils** — Docker, Git, Linux
 
 ---
