@@ -1,6 +1,6 @@
-# Jordan
+# TCHOUONLA Fanoelle
 
-**Développeur full-stack** — Cameroun
+**Étudiante & développeuse full-stack** — Cameroun
 
 Je conçois des applications qui doivent fonctionner là où l'infrastructure ne
 suit pas toujours : réseau intermittent, téléphones d'entrée de gamme,
