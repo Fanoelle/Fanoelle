@@ -34,6 +34,25 @@ son trajet avec un proche et peut déclencher une alerte d'un seul appui.
 
 [→ Voir le projet](https://github.com/Fanoelle/Securite-taxi)
 
+### 🤝 Mutuelle — module Odoo 17
+*Gestion d'une mutuelle d'entreprise*
+
+Adhérents et ayants droit, cotisations, prêts avec échéanciers et
+remboursements, caisse et opérations, aides sociales. Des tâches planifiées
+appliquent chaque mois les déductions de prêt et recalculent les retards, sans
+intervention manuelle.
+
+`Odoo 17` · `Python` · `PostgreSQL` · `QWeb`
+
+### 🏦 Microfinance — modules Odoo
+*Gestion de crédits et d'épargne — contribution*
+
+Cycle complet du crédit : comptes, versements et retraits, sessions de caisse,
+demandes avec validation à plusieurs niveaux, garanties, échéanciers,
+remboursements et pénalités. Sécurité par rôles et traçabilité des opérations.
+
+`Odoo` · `Python` · `PostgreSQL`
+
 ### 🎓 LinguaCampus
 *Gestion d'un institut de langues*
 
@@ -51,6 +70,7 @@ pédagogique, délivrance d'attestation.
 **Back-end** — NestJS, Django, Node.js, PostgreSQL
 **Mobile** — Flutter, Dart, SQLite
 **Front-end** — React, Next.js, TypeScript
+**ERP** — Odoo 15 & 17, modules métier, rapports QWeb
 **Outils** — Docker, Git, Linux
 
 ---
