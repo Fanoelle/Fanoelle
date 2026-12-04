@@ -39,14 +39,21 @@ son trajet avec un proche et peut déclencher une alerte d'un seul appui.
 *Dépôt privé — démonstration sur demande*
 
 ### 🤝 Mutuelle — module Odoo 17
-*Gestion d'une mutuelle d'entreprise*
+*Deux mutuelles d'entreprise, fonds séparés*
 
-Adhérents et ayants droit, cotisations, prêts avec échéanciers et
-remboursements, caisse et opérations, aides sociales. Des tâches planifiées
-appliquent chaque mois les déductions de prêt et recalculent les retards, sans
-intervention manuelle.
+Deux mutuelles dans une seule application — celle du personnel, celle des
+cadres — dont les fonds ne se mélangent jamais : chaque caisse porte la nature
+du fonds qu'elle détient, et une écriture qui franchirait la cloison est
+refusée. Cotisations, tontine à enchères, crédits avec avaliste, prestations,
+sanctions, trésorerie et journal d'audit.
 
-`Odoo 17` · `Python` · `PostgreSQL` · `QWeb`
+Le rapprochement des retenues sur salaire confronte ce que l'employeur a
+prélevé à ce qu'il a reversé. Le solde de départ compense l'épargne du partant
+avant de réclamer son crédit à l'avaliste. Le pointage mensuel part de la liste
+des membres, pour qu'un effectif de plusieurs milliers se valide en cochant des
+noms.
+
+`Odoo 17` · `Python` · `PostgreSQL` · `OWL` · `QWeb`
 
 ### 🏦 Microfinance — modules Odoo
 *Gestion de crédits et d'épargne — contribution*
